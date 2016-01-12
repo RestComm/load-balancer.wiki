@@ -1,0 +1,1 @@
+[SMPP load balancer diagram](https://docs.google.com/presentation/d/19TkumxfUruDqcRytUbC3mOEmcosYWNGYjiBLMNEuHZo/edit?usp=sharing)
